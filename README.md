@@ -25,7 +25,7 @@ A curated list of awesome Catholic projects, libraries and software.
 
 ## APIs
 
-* [liturgia-diaria](https://github.com/Dancrf/liturgia-diaria) ⭐ 223 | 🐛 8 | 📅 2026-04-24 - An API for the daily readings in Portuguese.
+* [liturgia-diaria](https://github.com/Dancrf/liturgia-diaria) ⭐ 224 | 🐛 8 | 📅 2026-04-24 - An API for the daily readings in Portuguese.
 * [church-calendar-api](https://github.com/igneus/church-calendar-api) ⭐ 139 | 🐛 12 | 🌐 Ruby | 📅 2024-04-01 - RESTful API providing Roman Catholic church calendar data for your apps.
 * [Liturgical Calendar](https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI) ⭐ 111 | 🐛 53 | 🌐 PHP | 📅 2026-11-25 - A PHP script that will generate the liturgical calendar for any given year, based on the General Roman Calendar, calculating the mobile festivities and the precedence of solemnities, feasts, and memorials.
 * [Biblia-Sacra-Vulgata](https://github.com/aseemsavio/Biblia-Sacra-Vulgata) ⭐ 19 | 🐛 1 | 🌐 Kotlin | 📅 2021-11-21 - Biblia Sacra Vulgata is a RESTful API project primarily serving the Original Latin Vulgate ( ✝️ Biblia Sacra Vulgata) and its English Translation - Catholic Public Domain Version (CPDV) with study notes.
@@ -35,7 +35,7 @@ A curated list of awesome Catholic projects, libraries and software.
 * [The-Collection-of-Catholic-Prayers-API](https://github.com/erickouassi/The-Collection-of-Catholic-Prayers-Api) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2025-12-18 - Comprehensive REST API providing access to a wide collection of traditional Catholic prayers, devotions, and liturgical resources.
 * [MotivationalAPI](https://github.com/GomezMig03/MotivationalAPI) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2025-09-03 - Help people overcome their problems with catholic and secular motivational phrases.
 * [caminho-api](https://github.com/ElderFausto/caminho-api) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-10-22 - A public API, built with Python and FastAPI, that serves the 999 points of the book "The Way" by Saint Josemaria Escrivá in portuguese.
-* [lumen-impulse](https://github.com/michaelporwol/lumen-impulse) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - API for Daily Catholic gospel reflections in German, English, and Polish, generated via GitHub Actions and Magisterium AI.
+* [lumen-impulse](https://github.com/michaelporwol/lumen-impulse) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - API for Daily Catholic gospel reflections in German, English, and Polish, generated via GitHub Actions and Magisterium AI.
 * [AELF](https://api.aelf.org/) - A French API for the Liturgy of the Hours.
 * [matosSoaresBibliaApi](https://github.com/edsonbittencourt/matosSoaresBibliaApi) - API to access verses from the Vulgate Sisto-Clementina translated by Father Matos Soares into Portuguese.
 
@@ -64,7 +64,7 @@ A curated list of awesome Catholic projects, libraries and software.
 * [AquinasOperaOmnia](https://github.com/Geremia/AquinasOperaOmnia) ⭐ 94 | 🐛 0 | 🌐 HTML | 📅 2026-11-28 - The full works of St. Thomas Aquinas.
 * [catechism-ccc-json](https://github.com/nossbigg/catechism-ccc-json) ⭐ 43 | 🐛 2 | 🌐 Python | 📅 2022-12-08 - The Catechism of the Catholic Chruch in JSON.
 * [catholicism-in-json](https://github.com/aseemsavio/catholicism-in-json) ⭐ 37 | 🐛 3 | 🌐 Python | 📅 2022-09-24 - The Catechism of the Catholic Church, The Canon Law, and The General Instruction of The Roman Missal in usable JSON format.
-* [vulgata](https://github.com/borderstech/vulgata) ⭐ 21 | 🐛 0 | 🌐 Go | 📅 2020-08-18 - The Holy Bible with both the Douay-Rheims English and Clementina Vulgata Latin texts.
+* [vulgata](https://github.com/borderstech/vulgata) ⭐ 21 | 🐛 0 | 🌐 Go | 📅 2026-11-29 - The Holy Bible with both the Douay-Rheims English and Clementina Vulgata Latin texts.
 * [pytholic](https://github.com/Medromenax/pytholic) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2022-03-28 - Catholic-themed python package.
 * [graduale-romanum-1908](https://github.com/ahinkley/graduale-romanum-1908) ⭐ 12 | 🐛 0 | 🌐 TeX | 📅 2015-10-02 - 1908 Vatican Edition Graduale Romanum retypeset in Gregorio 4.
 * [romanus](https://github.com/borderstech/romanus) ⭐ 11 | 🐛 0 | 🌐 Go | 📅 2026-05-11 - The entire Roman Catechism of the Council of Trent.
@@ -85,9 +85,9 @@ A curated list of awesome Catholic projects, libraries and software.
 
 ## Mobile-Apps
 
-* [Catholic Diocese App (Android)](https://github.com/geerlingguy/Catholic-Diocese-App-Android) ⭐ 19 | 🐛 3 | 🌐 Java | 📅 2012-09-13 - A Catholic diocese app for android.
+* [Catholic Diocese App (Android)](https://github.com/geerlingguy/Catholic-Diocese-App-Android) ⭐ 20 | 🐛 3 | 🌐 Java | 📅 2012-09-13 - A Catholic diocese app for android.
 * [Catholic Diocese App - iOS](https://github.com/geerlingguy/Catholic-Diocese-App-iOS) ⭐ 17 | 🐛 2 | 🌐 Objective-C | 📅 2012-08-27 - A Catholic diocese app for iOS.
-* [Mariam](https://github.com/aldrinzigmundv/mariam) ⭐ 5 | 🐛 2 | 🌐 Dart | 📅 2024-09-02 - Meditative rosary app that enables believers to pray the Rosary.
+* [Mariam](https://github.com/aldrinzigmundv/mariam) ⭐ 6 | 🐛 2 | 🌐 Dart | 📅 2024-09-02 - Meditative rosary app that enables believers to pray the Rosary.
 * [St. Andrew Novena Mobile App](https://github.com/mftruso/st-andrew-novena) ⭐ 0 | 🐛 6 | 🌐 Dart | 📅 2026-11-04 - Flutter app to count daily recitations of the St. Andrew novena prayer, 15 times daily.
 * [Prayer Book](https://codeberg.org/jozo/prayer-book) - Mobile app with catholic prayers.
 * [Rosarium](https://codeberg.org/Krixec/Rosarium) - Multilingual rosary app.
@@ -100,11 +100,11 @@ A curated list of awesome Catholic projects, libraries and software.
 
 ## Themes
 
-* [omarchy-rosary-theme](https://github.com/whelanh/omarchy-rosary-theme) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-10-24 - Sacred-art theme for Omarchy featuring 20 public-domain paintings that rotate daily with the mysteries of the Rosary.
+* [omarchy-rosary-theme](https://github.com/whelanh/omarchy-rosary-theme) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-10-24 - Sacred-art theme for Omarchy featuring 20 public-domain paintings that rotate daily with the mysteries of the Rosary.
 
 ## Web-Apps
 
-* [divinum-officium](https://github.com/DivinumOfficium/divinum-officium) ⭐ 489 | 🐛 0 | 🌐 HTML | 📅 2026-11-27 - The traditional divine office.
+* [divinum-officium](https://github.com/DivinumOfficium/divinum-officium) ⭐ 489 | 🐛 0 | 🌐 HTML | 📅 2026-11-28 - The traditional divine office.
 * [biblos.app](https://github.com/dssjon/biblos) ⭐ 237 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Semantic Bible Search and Multi-Layered Analysis. Demo at <https://www.biblos.app>.
 * [Missale Meum](https://github.com/mmolenda/missalemeum) ⭐ 121 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - 1962 Roman Catholic Missal for the Traditional Latin Mass.
 * [Confessit](https://github.com/kas-catholic/confessit-web) ⭐ 30 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-02 - A Progressive Web App designed to help Roman Catholics prepare for the sacrament of confession by examining their conscience.
@@ -115,7 +115,7 @@ A curated list of awesome Catholic projects, libraries and software.
 * [random-bible-verses](https://github.com/rat9615/random-bible-verses/) ⭐ 9 | 🐛 0 | 🌐 CSS | 📅 2020-11-24 - Requests and displays random passages from a Bible api.
 * [Catholic Daily Readings](https://github.com/tbaba007/CatholicDaily) ⭐ 8 | 🐛 18 | 🌐 JavaScript | 📅 2023-01-06 - Fetches Daily Mass Readings from EWTN API, Daily Catholic Prayers and Know your Faith; includes Catholic prayers.
 * [Pray the Rosary](https://github.com/marchiartur/pray-the-rosary) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2023-06-11 - A Progressive Web App designed to help Roman Catholics pray the Rosary. Demo at <https://prayrosary.netlify.app/>.
-* [Rosarium](https://github.com/leozamboni/Rosarium) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2025-03-20 - Web application designed to help Catholics pray the Holy Rosary in Latin in an interactive and immersive way through 3D models of Catholic churches generated through photogrammetry. Demo: <https://leozamboni.github.io/Rosarium/>.
+* [Rosarium](https://github.com/leozamboni/Rosarium) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2025-03-20 - Web application designed to help Catholics pray the Holy Rosary in Latin in an interactive and immersive way through 3D models of Catholic churches generated through photogrammetry. Demo: <https://leozamboni.github.io/Rosarium/>.
 * [Domus](https://github.com/leozamboni/Domus) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-11 - Web application designed to visit churches around the world through 3D models generated by photogrammetry. Demo: <https://leozamboni.github.io/Domus/>.
 * [Citation Generator](https://github.com/matefs/Citation-Generator) ⭐ 4 | 🐛 0 | 🌐 CSS | 📅 2023-01-21 - Create quotes from Saints, the Bible or any based author.
 * [Ember Days](https://github.com/saint-isidore-guild/ember-days) ⭐ 4 | 🐛 18 | 🌐 JavaScript | 📅 2023-02-20 - Display the Ember Days for a given year.
@@ -147,10 +147,10 @@ A curated list of awesome Catholic projects, libraries and software.
 ## Related-Awesome-Lists
 
 * [Awesome Theology](https://github.com/historical-theology/awesome-theology) ⭐ 72 | 🐛 0 | 📅 2026-10-29 - A curated list of open source software for Catholic theology.
-* [Awesome Catholic (CatholicOS)](https://github.com/CatholicOS/awesome-catholic) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2026-11-16 - A curated list of Catholic technology projects.
+* [Awesome Catholic (CatholicOS)](https://github.com/CatholicOS/awesome-catholic) ⭐ 43 | 🐛 2 | 🌐 Python | 📅 2026-11-16 - A curated list of Catholic technology projects.
 * [Awesome Church Calendar](https://github.com/calendarium-romanum/awesome-church-calendar) ⭐ 31 | 🐛 4 | 📅 2022-10-11 - List of software related to liturgical calendar computations.
 * [Awesome Bible](https://github.com/awesome-bible/awesome-bible.github.io) ⭐ 16 | 🐛 8 | 📅 2026-09-09 - A curated list of awesome resources and websites about the Bible and topics related to it.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

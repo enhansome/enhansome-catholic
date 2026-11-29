@@ -74,7 +74,7 @@
             "open_issues": 8,
             "owner": "Dancrf",
             "repo": "liturgia-diaria",
-            "stars": 223,
+            "stars": 224,
             "topics": [
               "catholic",
               "catholicism",
@@ -362,7 +362,7 @@
             "id": 1159221726,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T05:18:53Z",
+            "last_commit": "2026-11-29T19:12:26Z",
             "open_issues": 0,
             "owner": "michaelporwol",
             "repo": "lumen-impulse",
@@ -405,7 +405,7 @@
             "id": 20884374,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T15:38:52Z",
+            "last_commit": "2026-11-28T19:44:00Z",
             "open_issues": 103,
             "owner": "gregorio-project",
             "repo": "gregorio",
@@ -829,7 +829,7 @@
             "id": 156564931,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2020-08-18T00:19:54Z",
+            "last_commit": "2026-11-29T19:26:39Z",
             "open_issues": 0,
             "owner": "mborders",
             "repo": "vulgata",
@@ -1136,7 +1136,7 @@
             "open_issues": 3,
             "owner": "geerlingguy",
             "repo": "Catholic-Diocese-App-Android",
-            "stars": 19,
+            "stars": 20,
             "topics": [
               "android",
               "app",
@@ -1193,7 +1193,7 @@
             "open_issues": 2,
             "owner": "aldrinzigmundv",
             "repo": "mariam",
-            "stars": 5,
+            "stars": 6,
             "topics": [
               "app",
               "catholic",
@@ -1287,7 +1287,7 @@
             "open_issues": 0,
             "owner": "whelanh",
             "repo": "omarchy-rosary-theme",
-            "stars": 2,
+            "stars": 3,
             "topics": [
               "catholic",
               "cursor-theme",
@@ -1319,7 +1319,7 @@
             "id": 33470245,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:02:44Z",
+            "last_commit": "2026-11-28T23:24:31Z",
             "open_issues": 0,
             "owner": "DivinumOfficium",
             "repo": "divinum-officium",
@@ -1591,7 +1591,7 @@
             "open_issues": 0,
             "owner": "leozamboni",
             "repo": "Rosarium",
-            "stars": 6,
+            "stars": 7,
             "topics": [
               "catholic",
               "catholicism",
@@ -2008,7 +2008,7 @@
             "open_issues": 2,
             "owner": "CatholicOS",
             "repo": "awesome-catholic",
-            "stars": 42,
+            "stars": 43,
             "topics": [
               "awesome-list",
               "catholic"
@@ -2068,7 +2068,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:04:50.086Z",
+    "last_updated": "2026-11-29T19:30:40.099Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome open-source Catholic projects, libraries and software",
