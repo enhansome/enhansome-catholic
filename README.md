@@ -35,13 +35,13 @@ A curated list of awesome Catholic projects, libraries and software.
 * [The-Collection-of-Catholic-Prayers-API](https://github.com/erickouassi/The-Collection-of-Catholic-Prayers-Api) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2025-12-18 - Comprehensive REST API providing access to a wide collection of traditional Catholic prayers, devotions, and liturgical resources.
 * [MotivationalAPI](https://github.com/GomezMig03/MotivationalAPI) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2025-09-03 - Help people overcome their problems with catholic and secular motivational phrases.
 * [caminho-api](https://github.com/ElderFausto/caminho-api) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-10-22 - A public API, built with Python and FastAPI, that serves the 999 points of the book "The Way" by Saint Josemaria Escrivá in portuguese.
-* [lumen-impulse](https://github.com/michaelporwol/lumen-impulse) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - API for Daily Catholic gospel reflections in German, English, and Polish, generated via GitHub Actions and Magisterium AI.
+* [lumen-impulse](https://github.com/michaelporwol/lumen-impulse) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - API for Daily Catholic gospel reflections in German, English, and Polish, generated via GitHub Actions and Magisterium AI.
 * [AELF](https://api.aelf.org/) - A French API for the Liturgy of the Hours.
 * [matosSoaresBibliaApi](https://github.com/edsonbittencourt/matosSoaresBibliaApi) - API to access verses from the Vulgate Sisto-Clementina translated by Father Matos Soares into Portuguese.
 
 ## Apps
 
-* [gregorio](https://github.com/gregorio-project/gregorio) ⭐ 224 | 🐛 103 | 🌐 C | 📅 2026-11-28 - Software application for engraving Gregorian Chant scores on a computer.
+* [gregorio](https://github.com/gregorio-project/gregorio) ⭐ 224 | 🐛 106 | 🌐 C | 📅 2026-11-28 - Software application for engraving Gregorian Chant scores on a computer.
 * [Lectionary](https://github.com/Dev1an/Lectionary) ⭐ 7 | 🐛 0 | 🌐 Swift | 📅 2020-03-01 - A beautifully designed app to view daily readings in different languages. Can export JSON to create booklets for Nightfever Leuven.
 * [Hours](https://github.com/chrisvo/hours-rs) ⭐ 1 | 🐛 2 | 🌐 Rust | 📅 2026-11-27 - A native desktop reader for the Roman Catholic Liturgy of the Hours.
 * [Little Office](https://apps.apple.com/us/app/the-little-office/id6746760526) - The Little Office of the Blessed Virgin Mary for iOS, built with an elegant and easy to use UI. Android coming soon!
@@ -100,13 +100,13 @@ A curated list of awesome Catholic projects, libraries and software.
 
 ## Themes
 
-* [omarchy-rosary-theme](https://github.com/whelanh/omarchy-rosary-theme) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-10-24 - Sacred-art theme for Omarchy featuring 20 public-domain paintings that rotate daily with the mysteries of the Rosary.
+* [omarchy-rosary-theme](https://github.com/whelanh/omarchy-rosary-theme) ⭐ 3 | 🐛 0 | 📅 2026-11-30 - Sacred-art theme for Omarchy featuring 20 public-domain paintings that rotate daily with the mysteries of the Rosary.
 
 ## Web-Apps
 
-* [divinum-officium](https://github.com/DivinumOfficium/divinum-officium) ⭐ 489 | 🐛 0 | 🌐 HTML | 📅 2026-11-28 - The traditional divine office.
+* [divinum-officium](https://github.com/DivinumOfficium/divinum-officium) ⭐ 489 | 🐛 0 | 🌐 HTML | 📅 2026-11-30 - The traditional divine office.
 * [biblos.app](https://github.com/dssjon/biblos) ⭐ 237 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Semantic Bible Search and Multi-Layered Analysis. Demo at <https://www.biblos.app>.
-* [Missale Meum](https://github.com/mmolenda/missalemeum) ⭐ 121 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - 1962 Roman Catholic Missal for the Traditional Latin Mass.
+* [Missale Meum](https://github.com/mmolenda/missalemeum) ⭐ 121 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - 1962 Roman Catholic Missal for the Traditional Latin Mass.
 * [Confessit](https://github.com/kas-catholic/confessit-web) ⭐ 30 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-02 - A Progressive Web App designed to help Roman Catholics prepare for the sacrament of confession by examining their conscience.
 * [Catechism](https://github.com/nossbigg/catechism) ⭐ 28 | 🐛 24 | 🌐 TypeScript | 📅 2023-01-04 -  The Catechism of the Catholic Church, modernised ⭐️⛪️.
 * [US Diocese Mapper](https://github.com/kburchfiel/us_diocese_mapper/) ⭐ 16 | 🐛 1 | 🌐 HTML | 📅 2024-04-09 - Create interactive and static maps of Latin Rite Catholic dioceses, provinces, and cathedrals within the United States.
@@ -149,8 +149,8 @@ A curated list of awesome Catholic projects, libraries and software.
 * [Awesome Theology](https://github.com/historical-theology/awesome-theology) ⭐ 72 | 🐛 0 | 📅 2026-10-29 - A curated list of open source software for Catholic theology.
 * [Awesome Catholic (CatholicOS)](https://github.com/CatholicOS/awesome-catholic) ⭐ 43 | 🐛 2 | 🌐 Python | 📅 2026-11-16 - A curated list of Catholic technology projects.
 * [Awesome Church Calendar](https://github.com/calendarium-romanum/awesome-church-calendar) ⭐ 31 | 🐛 4 | 📅 2022-10-11 - List of software related to liturgical calendar computations.
-* [Awesome Bible](https://github.com/awesome-bible/awesome-bible.github.io) ⭐ 16 | 🐛 8 | 📅 2026-09-09 - A curated list of awesome resources and websites about the Bible and topics related to it.
+* [Awesome Bible](https://github.com/awesome-bible/awesome-bible.github.io) ⭐ 16 | 🐛 6 | 📅 2026-09-09 - A curated list of awesome resources and websites about the Bible and topics related to it.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
